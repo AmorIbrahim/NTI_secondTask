@@ -22,7 +22,6 @@ form.addEventListener('submit', function(e){
   const file = fileInput.files[0];
 
   if (file) {
-    // إذا المستخدم رفع صورة جديدة
     const reader = new FileReader();
     reader.onload = function() {
       const img = new Image();
